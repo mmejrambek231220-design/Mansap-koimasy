@@ -9,7 +9,9 @@
     "db:init": "node init-db.js",
     "db:seed": "node seed-demo.js",
     "export:surveys": "node export-surveys.js",
-    "generate:surveys": "node ../tools/generate-surveys.js"
+    "generate:surveys": "node ../tools/generate-surveys.js",
+    "test": "node --test --test-concurrency=1 test/api.test.js",
+    "test:ui": "node test/ui-e2e.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

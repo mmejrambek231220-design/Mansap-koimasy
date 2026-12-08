@@ -1,0 +1,21 @@
+> sqlcmd -S localhost -E -d MansapKompasy -i experiments/demo.sql
+Server|DatabaseName|Version
+------|------------|-------
+WIN-KOI2N5INV77|MansapKompasy|17.0.1000.7
+TableName|RowsCount
+---------|---------
+EducationPrograms|69
+EmployerHires|340
+EmployerSalary|184
+EmployerSkillRatings|1730
+EmployerSurveys|150
+Organizations|168
+ProgramGraduates|345
+ProgramSkills|596
+Sessions|1
+Users|1
+SkillId|Up|Same|Down|n
+-------|--|----|----|-
+0|22|5|0|27
+6|26|0|0|26
+19|0|7|49|56

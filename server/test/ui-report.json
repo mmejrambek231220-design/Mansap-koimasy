@@ -1,0 +1,86 @@
+[
+ {
+  "url": "/index.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2734
+ },
+ {
+  "url": "/forecast.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2526
+ },
+ {
+  "url": "/professions.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2523
+ },
+ {
+  "url": "/profession.html?id=0",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2533
+ },
+ {
+  "url": "/skills.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2524
+ },
+ {
+  "url": "/skill.html?id=6",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2527
+ },
+ {
+  "url": "/vacancies.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2532
+ },
+ {
+  "url": "/vacancy.html?id=10",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2519
+ },
+ {
+  "url": "/model.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2518
+ },
+ {
+  "url": "/login.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2523
+ },
+ {
+  "url": "/account.html",
+  "element": true,
+  "text": true,
+  "errors": [],
+  "ms": 2523
+ },
+ {
+  "url": "сценарий: тіркелу → сауалнама → кабинет",
+  "register": 201,
+  "survey": 201,
+  "title": "Сәлем, Айгерім!",
+  "errors": []
+ }
+]
