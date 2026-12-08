@@ -121,7 +121,16 @@ python collector/enbek_collector.py --help
 # Барлығын кезекпен + CSV экспорт
 python collector/run_all.py --details --csv collector/data/vacancies.csv
 python collector/run_all.py --only hh --hh-mock collector/fixtures/hh_sample.json
+
+# SQLite қоймасын сайт форматына экспорттау → data/dataset-real.js
+python collector/export_site.py
 ```
+
+`export_site.py` анықтамалықтарды (өңір, сала, мамандық, дағды) `data/dataset.js`-тен алады,
+сондықтан индекстер сайтпен сәйкес. Вакансия мамандығы (іздеу сұрауы немесе лауазым мәтіні бойынша)
+және өңірі анықталса ғана экспортталады. Жалақысы жоқ вакансиялар мамандық медианасымен толтырылады.
+`data/dataset.js` өзгермейді; нақты деректерге көшу үшін беттердегі `data/dataset.js` сілтемесін
+`data/dataset-real.js`-ке ауыстыру жеткілікті.
 
 `hh_collector.py` опциялары:
 

@@ -49,6 +49,7 @@
 - `enbek_collector.py` — Enbek.kz, әр сұраныс алдында robots.txt тексеріледі (іздеу беттері тыйым салынған).
 - `common/` — `Vacancy` моделі, 47 дағды сөздігі (`extract_skills`), SQLite (`vacancies`, `skills`, `vacancy_skills`), Windows консоліне UTF-8 түзетуі.
 - Тексеру: `cd collector && python run_all.py --hh-mock fixtures/hh_sample.json` → 14 вакансия (hh 5, LinkedIn 5, Enbek 4).
+- `export_site.py` — SQLite → `data/dataset-real.js` (`window.MK_DATA`, fetch-hh.js форматымен бірдей). Анықтамалықтар `data/dataset.js`-тен; мамандығы мен өңірі анықталмаған вакансия өткізіледі. Сайт әлі `data/dataset.js`-ті (демо) оқиды — ауыстыру қолмен.
 
 ### 6. Сүзгі панелі — `js/mk-filters.js`, `css/mk-filters.css`
 - Беттердегі `<form class="filters">` экранның оң жақ шетіндегі «Сүзгі» батырмасы ашатын шағын (400px) панельге көшіріледі.
@@ -93,7 +94,7 @@
 
 ## Әрі қарай не істеу керек
 1. **Нақты деректер жинау** — dev.hh.ru-да токен алып, `HH_TOKEN` орнатып, `collector` арқылы нақты вакансиялар жинау; LinkedIn үшін Kaggle датасетін жүктеу.
-2. **Collector → сайт** — SQLite базасын тоқсан бойынша агрегаттап, `data/dataset.js` форматына экспорттайтын скрипт жазу (`common/db.py`-ге `export_dataset_js`).
+2. **Collector → сайт** — экспорт скрипті бар (`collector/export_site.py`); қалғаны: нақты деректер жинап (HH_TOKEN, Kaggle CSV), беттерді `data/dataset-real.js`-ке ауыстыру.
 3. **Бос беттер** — мәзірдегі `#` сілтемелері: «Жалақы», «Өңірлер», «Олқылық талдауы», «Мансап кеңесшісі».
    - Анимацияны MP4-ке экспорттау (ffmpeg қажет, пайдаланушы рұқсатымен).
 4. **ML бөлімін күшейту** — Holt моделін басқа әдістермен салыстыру (ARIMA, Prophet, сызықтық регрессия, мүмкін LSTM/градиентті бустинг), нәтижені кестеге шығару. Курстық жұмысқа маңызды.
